@@ -1,0 +1,27 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "types": [
+      "node",
+      "jest",
+      "@playwright/test"
+    ],
+    "noEmit": true
+  },
+  "include": [
+    "src",
+    "pages",
+    "utils",
+    "fixtures",
+    "tests",
+    "playwright.config.ts",
+    "jest.config.ts"
+  ]
+}
