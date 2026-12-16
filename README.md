@@ -48,3 +48,7 @@ npm run report
 - Run `npm run test:unit` on every push.
 - Run `npm run test:e2e` on PRs or nightly.
 - Cache `~/.cache/ms-playwright` between CI runs.
+
+## Author
+
+[BABOR-AIQA](https://github.com/BABOR-AIQA)
